@@ -11,6 +11,7 @@ build/
 .env
 .env.*
 !.env.example
+*.local
 
 # Vercel
 .vercel/
@@ -31,16 +32,13 @@ coverage/
 .vite/
 .eslintcache
 
-# IDE
+# Editors and IDEs
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Operating system
+# Operating systems
 .DS_Store
 Thumbs.db
 Desktop.ini
-
-# Local files
-*.local
