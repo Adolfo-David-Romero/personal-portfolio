@@ -1,11 +1,12 @@
-import "./App.css";
+import { Button } from "@/components/ui/button/button";
+import { Badge } from "@/components/ui/badge/badge";
 
 function App() {
   return (
-    <main>
-      <h1>Adolfo David Romero</h1>
-      <p>Software Developer</p>
-    </main>
+    <>
+      <Button variant="EXEC">INITIATE</Button>
+      <Badge variant="ACTIVE">ONLINE</Badge>
+    </>
   );
 }
 
